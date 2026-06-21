@@ -1,0 +1,11 @@
+# dependencies installed locally
+libs/
+.venv/
+
+# secrets / local config
+.env
+.env.local
+
+# python
+__pycache__/
+*.pyc
